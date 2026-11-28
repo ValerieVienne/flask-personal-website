@@ -109,6 +109,11 @@
         An agentic stock research tool covering US, European, Asian, Indian and Chinese markets across eight sectors. The agent discovers and ranks companies from real market data (yfinance, live FX rates, Wikipedia) and normalises every monetary metric to USD before ranking. GPT is used only to write the comparison table and investor briefing, so it never invents a ticker or a figure. Built with Python, Streamlit, Pandas and the OpenAI API.
       {% endcall %}
 
+      {% call project_card(slug='heart-disease', folder='project10', title='Heart Disease Risk Model — Interpretable ML', roles='ba dev', domain='Health',
+                           github='https://github.com/ValerieVienne/heart-disease-prediction', demo='https://heart-disease-prediction-7bwrv8zrvh3fwggqsqekfp.streamlit.app/', label='Heart Disease Risk Model') %}
+        A portfolio study predicting coronary artery disease with logistic regression. I framed the trade-off between missed cases and false alarms, then examined uncertainty, performance by sex and age, and missing test results. Filling in two key results automatically caused many more cases to be missed, so no score is given when information is missing. Built with Python, scikit-learn, SHAP and Streamlit, with automated tests and AI assistance. <strong>Not for medical use:</strong> it uses a small 1989 dataset and no medical professional has validated it. The public demo uses made-up examples only.
+      {% endcall %}
+
       {% call project_card(slug='portfolio', folder='project1', title='Portfolio Website', roles='dev', domain='Web',
                            github='https://github.com/ValerieVienne/flask-personal-website', demo='https://valerie-vienne.com/', label='Portfolio Website') %}
         This website! Built using Flask, HTML, CSS, and Bootstrap. Includes user contact form to contact me, my linkedin and CV to download. A dark mode is available.
