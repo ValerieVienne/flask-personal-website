@@ -53,7 +53,7 @@
         <span class="badge bg-light text-dark border me-1">{{ domain }}</span>
         {% if wip %}<span class="badge bg-info text-dark">Work in progress</span>{% endif %}
       </div>
-      <p>{{ caller() }}</p>
+      <div class="mb-3">{{ caller() }}</div>
       {% if github %}
       <a href="{{ github }}" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm me-2" onclick="gtag('event', 'click_project_link', {
         event_category: 'portfolio',
@@ -94,10 +94,19 @@
 
     <div class="container my-5">
 
-      {% call project_card(slug='healthpolicy', folder='project11', title='HealthPolicy Simulator — Multi-Agent Negotiation (KI-Challenge)', roles='ai-eng fde ba', domain='Health',
+      {% call project_card(slug='healthpolicy', folder='project11', title='HealthPolicy Simulator — KI-Challenge', roles='ai-eng fde ba', domain='Health',
                            github='https://github.com/KIChallenge/WomaninAIAustria', label='HealthPolicy Simulator') %}
-        A team prototype for the SV KI-Challenge 2026 that simulates health-policy negotiations in Austria. AI agents with fixed personas (social insurance, medical chamber, patient advocacy and finance ministry) debate a question over several rounds, with optional human input between them. Federal and state law is retrieved live from Austria's RIS API, claims are fact-checked against the legal text, and the code, not the model, calculates scores and the verdict. Built with Python, Streamlit, the OpenAI API and Pydantic. The interface is in German. It is a prototype and does not replace legal advice or political decisions.
-        <br><br><strong>My contribution:</strong> I worked on the technical implementation, writing code with Claude as an AI coding assistant. Teammates led the legal topics, and a teammate focused on technical architecture and project steering helped get the project started.
+        A team prototype for the SV KI-Challenge 2026 in which AI agents representing Austrian health-policy institutions negotiate over several rounds. It retrieves law live from the RIS API, fact-checks claims against the legal text and calculates the verdict in code. Built with Python, Streamlit and the OpenAI API, with a German interface. Not legal advice.
+        <br><br><strong>My contribution:</strong> technical implementation, coding with Claude. Teammates led the legal topics, and one focused on architecture and project steering helped start the project.
+        <details class="mt-2">
+          <summary class="fw-semibold">Next steps (v2)</summary>
+          <ul class="mt-2 mb-0">
+            <li><strong>Hallucination rate:</strong> investigate it in depth. Our main hypothesis, still untested, is that our definition of a hallucination is too strict.</li>
+            <li><strong>Model comparison:</strong> test newer models to see whether the rate changes. GPT-4o mini was our AI coding assistant's suggestion, which we didn't question given the time limit. It also lets us control temperature.</li>
+            <li><strong>Data:</strong> connect more sources, which could also help.</li>
+          </ul>
+          <p class="mt-2 mb-0">In v1, we invested our time in the agent personas and in human checks of how plausible the discussion was.</p>
+        </details>
       {% endcall %}
 
       {% call project_card(slug='kitchen',folder='project6', title="Valérie's Kitchen — LLM Chatbot", roles='ai-eng fde', domain='Food & Lifestyle',
