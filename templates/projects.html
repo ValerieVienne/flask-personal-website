@@ -94,7 +94,13 @@
 
     <div class="container my-5">
 
-      {% call project_card(slug='kitchen', folder='project6', title="Valérie's Kitchen — LLM Chatbot", roles='ai-eng fde', domain='Food & Lifestyle',
+      {% call project_card(slug='healthpolicy', folder='project11', title='HealthPolicy Simulator — Multi-Agent Negotiation (KI-Challenge)', roles='ai-eng fde ba', domain='Health',
+                           github='https://github.com/KIChallenge/WomaninAIAustria', label='HealthPolicy Simulator') %}
+        A team prototype for the SV KI-Challenge 2026 that simulates health-policy negotiations in Austria. AI agents with fixed personas (social insurance, medical chamber, patient advocacy and finance ministry) debate a question over several rounds, with optional human input between them. Federal and state law is retrieved live from Austria's RIS API, claims are fact-checked against the legal text, and the code, not the model, calculates scores and the verdict. Built with Python, Streamlit, the OpenAI API and Pydantic. The interface is in German. It is a prototype and does not replace legal advice or political decisions.
+        <br><br><strong>My contribution:</strong> I worked on the technical implementation, writing code with Claude as an AI coding assistant. Teammates led the legal topics, and a teammate focused on technical architecture and project steering helped get the project started.
+      {% endcall %}
+
+      {% call project_card(slug='kitchen',folder='project6', title="Valérie's Kitchen — LLM Chatbot", roles='ai-eng fde', domain='Food & Lifestyle',
                            github='https://github.com/ValerieVienne/valerie-kitchen', demo='https://valerie-kitchen.streamlit.app/', label='Valerie Kitchen LLM Chatbot') %}
         A personalised AI cooking assistant built with GPT and Streamlit. Shows how a generic LLM becomes a focused product through prompt engineering alone: French, Asian and Mediterranean cuisine influences, known pantry staples, vegetarian-first suggestions and natural wine pairings. Includes prompt-injection and off-topic guardrails, response caching, context-window trimming, a session message limit and cost controls.
       {% endcall %}
